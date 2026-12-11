@@ -1,0 +1,3402 @@
+[
+  {
+    "id": "AL-0340",
+    "time": "02:51:59",
+    "device": "R30-G30",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0339",
+    "time": "02:51:57",
+    "device": "R29-G30",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0338",
+    "time": "02:51:55",
+    "device": "R28-G30",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0337",
+    "time": "02:51:53",
+    "device": "R27-G30",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0336",
+    "time": "02:51:52",
+    "device": "R22-G13",
+    "location": "R22",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0335",
+    "time": "02:51:51",
+    "device": "R26-G30",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0334",
+    "time": "02:51:49",
+    "device": "R24-F03",
+    "location": "R24",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0333",
+    "time": "02:51:49",
+    "device": "R25-G30",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0332",
+    "time": "02:51:47",
+    "device": "R24-G30",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0331",
+    "time": "02:51:45",
+    "device": "R23-G30",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0330",
+    "time": "02:51:43",
+    "device": "R22-G30",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0329",
+    "time": "02:51:41",
+    "device": "R21-G30",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0328",
+    "time": "02:51:39",
+    "device": "R30-G29",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0327",
+    "time": "02:51:37",
+    "device": "R29-G29",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0326",
+    "time": "02:51:36",
+    "device": "R28-G29",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0325",
+    "time": "02:51:34",
+    "device": "R27-G29",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0324",
+    "time": "02:51:32",
+    "device": "R26-G29",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0323",
+    "time": "02:51:30",
+    "device": "R25-G29",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0322",
+    "time": "02:51:28",
+    "device": "R24-G29",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0321",
+    "time": "02:51:26",
+    "device": "R23-G29",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0320",
+    "time": "02:51:25",
+    "device": "R23-F03",
+    "location": "R23",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0319",
+    "time": "02:51:24",
+    "device": "R22-G29",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0318",
+    "time": "02:51:22",
+    "device": "R21-G29",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0317",
+    "time": "02:51:20",
+    "device": "R30-G28",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0316",
+    "time": "02:51:18",
+    "device": "R29-G28",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0315",
+    "time": "02:51:16",
+    "device": "R28-G28",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0314",
+    "time": "02:51:15",
+    "device": "R27-G28",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0313",
+    "time": "02:51:13",
+    "device": "R26-G28",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0312",
+    "time": "02:51:11",
+    "device": "R25-G28",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0311",
+    "time": "02:51:09",
+    "device": "R24-G28",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0310",
+    "time": "02:51:07",
+    "device": "R23-G28",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0309",
+    "time": "02:51:05",
+    "device": "R21-G12",
+    "location": "R21",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0308",
+    "time": "02:51:05",
+    "device": "R22-G28",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0307",
+    "time": "02:51:03",
+    "device": "R21-G28",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0306",
+    "time": "02:51:01",
+    "device": "R22-F03",
+    "location": "R22",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0305",
+    "time": "02:51:01",
+    "device": "R30-G27",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0304",
+    "time": "02:50:59",
+    "device": "R29-G27",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0303",
+    "time": "02:50:57",
+    "device": "R28-G27",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0302",
+    "time": "02:50:55",
+    "device": "R27-G27",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0301",
+    "time": "02:50:53",
+    "device": "R26-G27",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0300",
+    "time": "02:50:52",
+    "device": "R25-G27",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0299",
+    "time": "02:50:50",
+    "device": "R24-G27",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0298",
+    "time": "02:50:48",
+    "device": "R23-G27",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0297",
+    "time": "02:50:46",
+    "device": "R22-G27",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0296",
+    "time": "02:50:44",
+    "device": "R21-G27",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0295",
+    "time": "02:50:42",
+    "device": "R30-G26",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0294",
+    "time": "02:50:40",
+    "device": "R29-G26",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0293",
+    "time": "02:50:38",
+    "device": "R21-F03",
+    "location": "R21",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0292",
+    "time": "02:50:38",
+    "device": "R28-G26",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0291",
+    "time": "02:50:36",
+    "device": "R27-G26",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0290",
+    "time": "02:50:34",
+    "device": "R26-G26",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0289",
+    "time": "02:50:32",
+    "device": "R25-G26",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0288",
+    "time": "02:50:31",
+    "device": "R24-G26",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0287",
+    "time": "02:50:29",
+    "device": "R23-G26",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0286",
+    "time": "02:50:27",
+    "device": "R22-G26",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0285",
+    "time": "02:50:25",
+    "device": "R21-G26",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0284",
+    "time": "02:50:23",
+    "device": "R30-G25",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0283",
+    "time": "02:50:21",
+    "device": "R29-G25",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0282",
+    "time": "02:50:19",
+    "device": "R28-G25",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0281",
+    "time": "02:50:18",
+    "device": "R30-G11",
+    "location": "R30",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0280",
+    "time": "02:50:17",
+    "device": "R27-G25",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0279",
+    "time": "02:50:15",
+    "device": "R26-G25",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0278",
+    "time": "02:50:14",
+    "device": "R30-F02",
+    "location": "R30",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0277",
+    "time": "02:50:13",
+    "device": "R25-G25",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0276",
+    "time": "02:50:11",
+    "device": "R24-G25",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0275",
+    "time": "02:50:09",
+    "device": "R23-G25",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0274",
+    "time": "02:50:08",
+    "device": "R22-G25",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0273",
+    "time": "02:50:06",
+    "device": "R21-G25",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0272",
+    "time": "02:50:04",
+    "device": "R30-G24",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0271",
+    "time": "02:50:02",
+    "device": "R29-G24",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0270",
+    "time": "02:50:00",
+    "device": "R28-G24",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0269",
+    "time": "02:49:58",
+    "device": "R27-G24",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0268",
+    "time": "02:49:56",
+    "device": "R26-G24",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0267",
+    "time": "02:49:54",
+    "device": "R25-G24",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0266",
+    "time": "02:49:52",
+    "device": "R24-G24",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0265",
+    "time": "02:49:50",
+    "device": "R29-F02",
+    "location": "R29",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0264",
+    "time": "02:49:50",
+    "device": "R23-G24",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0263",
+    "time": "02:49:48",
+    "device": "R22-G24",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0262",
+    "time": "02:49:47",
+    "device": "R21-G24",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0261",
+    "time": "02:49:45",
+    "device": "R30-G23",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0260",
+    "time": "02:49:43",
+    "device": "R29-G23",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0259",
+    "time": "02:49:41",
+    "device": "R28-G23",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0258",
+    "time": "02:49:39",
+    "device": "R27-G23",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0257",
+    "time": "02:49:37",
+    "device": "R26-G23",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0256",
+    "time": "02:49:35",
+    "device": "R25-G23",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0255",
+    "time": "02:49:33",
+    "device": "R24-G23",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0254",
+    "time": "02:49:31",
+    "device": "R29-G10",
+    "location": "R29",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0253",
+    "time": "02:49:31",
+    "device": "R23-G23",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0252",
+    "time": "02:49:29",
+    "device": "R22-G23",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0251",
+    "time": "02:49:27",
+    "device": "R28-F02",
+    "location": "R28",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0250",
+    "time": "02:49:27",
+    "device": "R21-G23",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0249",
+    "time": "02:49:26",
+    "device": "R30-G22",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0248",
+    "time": "02:49:24",
+    "device": "R29-G22",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0247",
+    "time": "02:49:22",
+    "device": "R28-G22",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0246",
+    "time": "02:49:20",
+    "device": "R27-G22",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0245",
+    "time": "02:49:18",
+    "device": "R26-G22",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0244",
+    "time": "02:49:16",
+    "device": "R25-G22",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0243",
+    "time": "02:49:14",
+    "device": "R24-G22",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0242",
+    "time": "02:49:12",
+    "device": "R23-G22",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0241",
+    "time": "02:49:10",
+    "device": "R22-G22",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0240",
+    "time": "02:49:08",
+    "device": "R21-G22",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0239",
+    "time": "02:49:06",
+    "device": "R30-G21",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0238",
+    "time": "02:49:04",
+    "device": "R29-G21",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0237",
+    "time": "02:49:03",
+    "device": "R27-F02",
+    "location": "R27",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0236",
+    "time": "02:49:03",
+    "device": "R28-G21",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0235",
+    "time": "02:49:01",
+    "device": "R27-G21",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0234",
+    "time": "02:48:59",
+    "device": "R26-G21",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0233",
+    "time": "02:48:57",
+    "device": "R25-G21",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0232",
+    "time": "02:48:55",
+    "device": "R24-G21",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0231",
+    "time": "02:48:53",
+    "device": "R23-G21",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0230",
+    "time": "02:48:51",
+    "device": "R22-G21",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0229",
+    "time": "02:48:49",
+    "device": "R21-G21",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0228",
+    "time": "02:48:47",
+    "device": "R30-G20",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0227",
+    "time": "02:48:45",
+    "device": "R29-G20",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0226",
+    "time": "02:48:44",
+    "device": "R28-G09",
+    "location": "R28",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0225",
+    "time": "02:48:43",
+    "device": "R28-G20",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0224",
+    "time": "02:48:42",
+    "device": "R27-G20",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0223",
+    "time": "02:48:40",
+    "device": "R26-F02",
+    "location": "R26",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0222",
+    "time": "02:48:40",
+    "device": "R26-G20",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0221",
+    "time": "02:48:38",
+    "device": "R25-G20",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0220",
+    "time": "02:48:36",
+    "device": "R24-G20",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0219",
+    "time": "02:48:34",
+    "device": "R23-G20",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0218",
+    "time": "02:48:32",
+    "device": "R22-G20",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0217",
+    "time": "02:48:30",
+    "device": "R21-G20",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0216",
+    "time": "02:48:28",
+    "device": "R30-G19",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0215",
+    "time": "02:48:26",
+    "device": "R29-G19",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0214",
+    "time": "02:48:24",
+    "device": "R28-G19",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0213",
+    "time": "02:48:22",
+    "device": "R27-G19",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0212",
+    "time": "02:48:20",
+    "device": "R26-G19",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0211",
+    "time": "02:48:19",
+    "device": "R25-G19",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0210",
+    "time": "02:48:17",
+    "device": "R24-G19",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0209",
+    "time": "02:48:16",
+    "device": "R25-F02",
+    "location": "R25",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0208",
+    "time": "02:48:15",
+    "device": "R23-G19",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0207",
+    "time": "02:48:13",
+    "device": "R22-G19",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0206",
+    "time": "02:48:11",
+    "device": "R21-G19",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0205",
+    "time": "02:48:09",
+    "device": "R30-G18",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0204",
+    "time": "02:48:07",
+    "device": "R29-G18",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0203",
+    "time": "02:48:05",
+    "device": "R28-G18",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0202",
+    "time": "02:48:03",
+    "device": "R27-G18",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0201",
+    "time": "02:48:01",
+    "device": "R26-G18",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0200",
+    "time": "02:47:59",
+    "device": "R25-G18",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0199",
+    "time": "02:47:58",
+    "device": "R24-G18",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0198",
+    "time": "02:47:57",
+    "device": "R27-G08",
+    "location": "R27",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0197",
+    "time": "02:47:56",
+    "device": "R23-G18",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0196",
+    "time": "02:47:54",
+    "device": "R22-G18",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0195",
+    "time": "02:47:52",
+    "device": "R24-F02",
+    "location": "R24",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0194",
+    "time": "02:47:52",
+    "device": "R21-G18",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0193",
+    "time": "02:47:50",
+    "device": "R30-G17",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0192",
+    "time": "02:47:48",
+    "device": "R29-G17",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0191",
+    "time": "02:47:46",
+    "device": "R28-G17",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0190",
+    "time": "02:47:44",
+    "device": "R27-G17",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0189",
+    "time": "02:47:42",
+    "device": "R26-G17",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0188",
+    "time": "02:47:40",
+    "device": "R25-G17",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0187",
+    "time": "02:47:38",
+    "device": "R24-G17",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0186",
+    "time": "02:47:36",
+    "device": "R23-G17",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0185",
+    "time": "02:47:35",
+    "device": "R22-G17",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0184",
+    "time": "02:47:33",
+    "device": "R21-G17",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0183",
+    "time": "02:47:31",
+    "device": "R30-G16",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0182",
+    "time": "02:47:29",
+    "device": "R23-F02",
+    "location": "R23",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0181",
+    "time": "02:47:29",
+    "device": "R29-G16",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0180",
+    "time": "02:47:27",
+    "device": "R28-G16",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0179",
+    "time": "02:47:25",
+    "device": "R27-G16",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0178",
+    "time": "02:47:23",
+    "device": "R26-G16",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0177",
+    "time": "02:47:21",
+    "device": "R25-G16",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0176",
+    "time": "02:47:19",
+    "device": "R24-G16",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0175",
+    "time": "02:47:17",
+    "device": "R23-G16",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0174",
+    "time": "02:47:15",
+    "device": "R22-G16",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0173",
+    "time": "02:47:14",
+    "device": "R21-G16",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0172",
+    "time": "02:47:12",
+    "device": "R30-G15",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0171",
+    "time": "02:47:10",
+    "device": "R26-G07",
+    "location": "R26",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0170",
+    "time": "02:47:10",
+    "device": "R29-G15",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0169",
+    "time": "02:47:08",
+    "device": "R28-G15",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0168",
+    "time": "02:47:06",
+    "device": "R27-G15",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0167",
+    "time": "02:47:05",
+    "device": "R22-F02",
+    "location": "R22",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0166",
+    "time": "02:47:04",
+    "device": "R26-G15",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0165",
+    "time": "02:47:02",
+    "device": "R25-G15",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0164",
+    "time": "02:47:00",
+    "device": "R24-G15",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0163",
+    "time": "02:46:58",
+    "device": "R23-G15",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0162",
+    "time": "02:46:56",
+    "device": "R22-G15",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0161",
+    "time": "02:46:54",
+    "device": "R21-G15",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0160",
+    "time": "02:46:53",
+    "device": "R30-G14",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0159",
+    "time": "02:46:51",
+    "device": "R29-G14",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0158",
+    "time": "02:46:49",
+    "device": "R28-G14",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0157",
+    "time": "02:46:47",
+    "device": "R27-G14",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0156",
+    "time": "02:46:45",
+    "device": "R26-G14",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0155",
+    "time": "02:46:43",
+    "device": "R25-G14",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0154",
+    "time": "02:46:42",
+    "device": "R21-F02",
+    "location": "R21",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0153",
+    "time": "02:46:41",
+    "device": "R24-G14",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0152",
+    "time": "02:46:39",
+    "device": "R23-G14",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0151",
+    "time": "02:46:37",
+    "device": "R22-G14",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0150",
+    "time": "02:46:35",
+    "device": "R21-G14",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0149",
+    "time": "02:46:33",
+    "device": "R30-G13",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0148",
+    "time": "02:46:31",
+    "device": "R29-G13",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0147",
+    "time": "02:46:30",
+    "device": "R28-G13",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0146",
+    "time": "02:46:28",
+    "device": "R27-G13",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0145",
+    "time": "02:46:26",
+    "device": "R26-G13",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0144",
+    "time": "02:46:24",
+    "device": "R25-G13",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0143",
+    "time": "02:46:23",
+    "device": "R25-G06",
+    "location": "R25",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0142",
+    "time": "02:46:22",
+    "device": "R24-G13",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0141",
+    "time": "02:46:20",
+    "device": "R23-G13",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0140",
+    "time": "02:46:18",
+    "device": "R30-F01",
+    "location": "R30",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0139",
+    "time": "02:46:18",
+    "device": "R22-G13",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0138",
+    "time": "02:46:16",
+    "device": "R21-G13",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0137",
+    "time": "02:46:14",
+    "device": "R30-G12",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0136",
+    "time": "02:46:12",
+    "device": "R29-G12",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0135",
+    "time": "02:46:10",
+    "device": "R28-G12",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0134",
+    "time": "02:46:09",
+    "device": "R27-G12",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0133",
+    "time": "02:46:07",
+    "device": "R26-G12",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0132",
+    "time": "02:46:05",
+    "device": "R25-G12",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0131",
+    "time": "02:46:03",
+    "device": "R24-G12",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0130",
+    "time": "02:46:01",
+    "device": "R23-G12",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0129",
+    "time": "02:45:59",
+    "device": "R22-G12",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0128",
+    "time": "02:45:57",
+    "device": "R21-G12",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0127",
+    "time": "02:45:55",
+    "device": "R30-G11",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0126",
+    "time": "02:45:54",
+    "device": "R29-F01",
+    "location": "R29",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0125",
+    "time": "02:45:53",
+    "device": "R29-G11",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0124",
+    "time": "02:45:51",
+    "device": "R28-G11",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0123",
+    "time": "02:45:49",
+    "device": "R27-G11",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0122",
+    "time": "02:45:47",
+    "device": "R26-G11",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0121",
+    "time": "02:45:46",
+    "device": "R25-G11",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0120",
+    "time": "02:45:44",
+    "device": "R24-G11",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0119",
+    "time": "02:45:42",
+    "device": "R23-G11",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0118",
+    "time": "02:45:40",
+    "device": "R22-G11",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0117",
+    "time": "02:45:38",
+    "device": "R21-G11",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0116",
+    "time": "02:45:36",
+    "device": "R24-G05",
+    "location": "R24",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0115",
+    "time": "02:45:36",
+    "device": "R30-G10",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0114",
+    "time": "02:45:34",
+    "device": "R29-G10",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0113",
+    "time": "02:45:32",
+    "device": "R28-G10",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0112",
+    "time": "02:45:31",
+    "device": "R28-F01",
+    "location": "R28",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0111",
+    "time": "02:45:30",
+    "device": "R27-G10",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0110",
+    "time": "02:45:28",
+    "device": "R26-G10",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0109",
+    "time": "02:45:26",
+    "device": "R25-G10",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0108",
+    "time": "02:45:25",
+    "device": "R24-G10",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0107",
+    "time": "02:45:23",
+    "device": "R23-G10",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0106",
+    "time": "02:45:21",
+    "device": "R22-G10",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0105",
+    "time": "02:45:19",
+    "device": "R21-G10",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0104",
+    "time": "02:45:17",
+    "device": "R30-G09",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0103",
+    "time": "02:45:15",
+    "device": "R29-G09",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0102",
+    "time": "02:45:13",
+    "device": "R28-G09",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0101",
+    "time": "02:45:11",
+    "device": "R27-G09",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0100",
+    "time": "02:45:09",
+    "device": "R26-G09",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0099",
+    "time": "02:45:07",
+    "device": "R27-F01",
+    "location": "R27",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0098",
+    "time": "02:45:07",
+    "device": "R25-G09",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0097",
+    "time": "02:45:05",
+    "device": "R24-G09",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0096",
+    "time": "02:45:03",
+    "device": "R23-G09",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0095",
+    "time": "02:45:02",
+    "device": "R22-G09",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0094",
+    "time": "02:45:00",
+    "device": "R21-G09",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0093",
+    "time": "02:44:58",
+    "device": "R30-G08",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0092",
+    "time": "02:44:56",
+    "device": "R29-G08",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0091",
+    "time": "02:44:54",
+    "device": "R28-G08",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0090",
+    "time": "02:44:52",
+    "device": "R27-G08",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0089",
+    "time": "02:44:50",
+    "device": "R26-G08",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0088",
+    "time": "02:44:49",
+    "device": "R23-G04",
+    "location": "R23",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0087",
+    "time": "02:44:48",
+    "device": "R25-G08",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0086",
+    "time": "02:44:46",
+    "device": "R24-G08",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0085",
+    "time": "02:44:44",
+    "device": "R26-F01",
+    "location": "R26",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0084",
+    "time": "02:44:44",
+    "device": "R23-G08",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0083",
+    "time": "02:44:42",
+    "device": "R22-G08",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0082",
+    "time": "02:44:41",
+    "device": "R21-G08",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0081",
+    "time": "02:44:39",
+    "device": "R30-G07",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0080",
+    "time": "02:44:37",
+    "device": "R29-G07",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0079",
+    "time": "02:44:35",
+    "device": "R28-G07",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0078",
+    "time": "02:44:33",
+    "device": "R27-G07",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0077",
+    "time": "02:44:31",
+    "device": "R26-G07",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0076",
+    "time": "02:44:29",
+    "device": "R25-G07",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0075",
+    "time": "02:44:27",
+    "device": "R24-G07",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0074",
+    "time": "02:44:25",
+    "device": "R23-G07",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0073",
+    "time": "02:44:23",
+    "device": "R22-G07",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0072",
+    "time": "02:44:21",
+    "device": "R21-G07",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0071",
+    "time": "02:44:20",
+    "device": "R25-F01",
+    "location": "R25",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0070",
+    "time": "02:44:20",
+    "device": "R30-G06",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0069",
+    "time": "02:44:18",
+    "device": "R29-G06",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0068",
+    "time": "02:44:16",
+    "device": "R28-G06",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0067",
+    "time": "02:44:15",
+    "device": "SW-B",
+    "location": "Unknown",
+    "type": "Network port errors",
+    "observation": "Network port errors increased.",
+    "severity": "Warning",
+    "origin": "Provided"
+  },
+  {
+    "id": "AL-0066",
+    "time": "02:44:14",
+    "device": "R27-G06",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0065",
+    "time": "02:44:12",
+    "device": "R26-G06",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0064",
+    "time": "02:44:10",
+    "device": "R25-G06",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0063",
+    "time": "02:44:08",
+    "device": "R24-G06",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0062",
+    "time": "02:44:06",
+    "device": "R23-G06",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0061",
+    "time": "02:44:04",
+    "device": "R22-G06",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0060",
+    "time": "02:44:02",
+    "device": "R22-G03",
+    "location": "R22",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0059",
+    "time": "02:44:02",
+    "device": "R21-G06",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0058",
+    "time": "02:44:00",
+    "device": "SW-A",
+    "location": "Unknown",
+    "type": "Network port errors",
+    "observation": "Network port errors increased.",
+    "severity": "Warning",
+    "origin": "Provided"
+  },
+  {
+    "id": "AL-0057",
+    "time": "02:44:00",
+    "device": "R30-G05",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0056",
+    "time": "02:43:58",
+    "device": "R29-G05",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0055",
+    "time": "02:43:57",
+    "device": "R28-G05",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0054",
+    "time": "02:43:56",
+    "device": "R24-F01",
+    "location": "R24",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0053",
+    "time": "02:43:55",
+    "device": "R27-G05",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0052",
+    "time": "02:43:53",
+    "device": "R26-G05",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0051",
+    "time": "02:43:51",
+    "device": "R25-G05",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0050",
+    "time": "02:43:49",
+    "device": "R24-G05",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0049",
+    "time": "02:43:47",
+    "device": "R23-G05",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0048",
+    "time": "02:43:45",
+    "device": "R22-G05",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0047",
+    "time": "02:43:43",
+    "device": "R21-G05",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0046",
+    "time": "02:43:41",
+    "device": "R30-G04",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0045",
+    "time": "02:43:39",
+    "device": "R29-G04",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0044",
+    "time": "02:43:37",
+    "device": "R28-G04",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0043",
+    "time": "02:43:36",
+    "device": "R27-G04",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0042",
+    "time": "02:43:34",
+    "device": "R26-G04",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0041",
+    "time": "02:43:33",
+    "device": "R23-F01",
+    "location": "R23",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0040",
+    "time": "02:43:32",
+    "device": "R25-G04",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0039",
+    "time": "02:43:30",
+    "device": "R24-G04",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0038",
+    "time": "02:43:28",
+    "device": "R23-G04",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0037",
+    "time": "02:43:26",
+    "device": "R22-G04",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0036",
+    "time": "02:43:24",
+    "device": "R21-G04",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0035",
+    "time": "02:43:22",
+    "device": "R30-G03",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0034",
+    "time": "02:43:20",
+    "device": "R29-G03",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0033",
+    "time": "02:43:18",
+    "device": "R28-G03",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0032",
+    "time": "02:43:16",
+    "device": "R27-G03",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0031",
+    "time": "02:43:15",
+    "device": "R21-G02",
+    "location": "R21",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0030",
+    "time": "02:43:14",
+    "device": "R26-G03",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0029",
+    "time": "02:43:13",
+    "device": "R25-G03",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0028",
+    "time": "02:43:11",
+    "device": "R24-G03",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0027",
+    "time": "02:43:09",
+    "device": "R22-F01",
+    "location": "R22",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0026",
+    "time": "02:43:09",
+    "device": "R23-G03",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0025",
+    "time": "02:43:07",
+    "device": "R22-G03",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0024",
+    "time": "02:43:05",
+    "device": "R21-G03",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0023",
+    "time": "02:43:03",
+    "device": "R30-G02",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0022",
+    "time": "02:43:01",
+    "device": "R29-G02",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0021",
+    "time": "02:43:00",
+    "device": "R21-G01",
+    "location": "R21",
+    "type": "Workload slowdown",
+    "observation": "Training workload slowed due to heat.",
+    "severity": "Warning",
+    "origin": "Provided"
+  },
+  {
+    "id": "AL-0020",
+    "time": "02:42:59",
+    "device": "R28-G02",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0019",
+    "time": "02:42:57",
+    "device": "R27-G02",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0018",
+    "time": "02:42:55",
+    "device": "R26-G02",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0017",
+    "time": "02:42:53",
+    "device": "R25-G02",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0016",
+    "time": "02:42:52",
+    "device": "R24-G02",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0015",
+    "time": "02:42:50",
+    "device": "R23-G02",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0014",
+    "time": "02:42:48",
+    "device": "R22-G02",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0013",
+    "time": "02:42:46",
+    "device": "R21-F01",
+    "location": "R21",
+    "type": "Fan speed",
+    "observation": "Rack fan reached full speed.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0012",
+    "time": "02:42:46",
+    "device": "R21-G02",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0011",
+    "time": "02:42:44",
+    "device": "R30-G01",
+    "location": "R30",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0010",
+    "time": "02:42:42",
+    "device": "R29-G01",
+    "location": "R29",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0009",
+    "time": "02:42:40",
+    "device": "R28-G01",
+    "location": "R28",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0008",
+    "time": "02:42:38",
+    "device": "R27-G01",
+    "location": "R27",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 88°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0007",
+    "time": "02:42:36",
+    "device": "R26-G01",
+    "location": "R26",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0006",
+    "time": "02:42:34",
+    "device": "R25-G01",
+    "location": "R25",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0005",
+    "time": "02:42:32",
+    "device": "R24-G01",
+    "location": "R24",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 85°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0004",
+    "time": "02:42:31",
+    "device": "R23-G01",
+    "location": "R23",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 89°C.",
+    "severity": "Warning",
+    "origin": "Simulated"
+  },
+  {
+    "id": "AL-0003",
+    "time": "02:42:30",
+    "device": "R22-G01",
+    "location": "R22",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 87°C.",
+    "severity": "Warning",
+    "origin": "Provided"
+  },
+  {
+    "id": "AL-0002",
+    "time": "02:42:10",
+    "device": "R21-G01",
+    "location": "R21",
+    "type": "GPU temperature",
+    "observation": "GPU temperature reached 86°C.",
+    "severity": "Warning",
+    "origin": "Provided"
+  },
+  {
+    "id": "AL-0001",
+    "time": "02:40:00",
+    "device": "P3",
+    "location": "Loop 3",
+    "type": "Cooling flow",
+    "observation": "Pump stopped. Coolant flow fell to zero.",
+    "severity": "Critical",
+    "origin": "Provided"
+  }
+]
